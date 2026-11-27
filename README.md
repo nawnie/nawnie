@@ -42,7 +42,7 @@ These are inspectable portfolio examples built around problems I have handled in
 
 | Project | What it demonstrates |
 | --- | --- |
-| **[Kairo](https://github.com/nawnie/kairo)** | Public program-inspection and question-answering layer backed by a broader private non-LLM research program exploring selective repair, competing explanations, stateful discovery, change transport, workflow reuse, and evidence-gated adaptation |
+| **[Kairo](https://github.com/nawnie/kairo)** | Evidence-oriented program inspection and question answering, with a [newer experimental source snapshot](https://github.com/nawnie/kairo/tree/codex/kairo-latest-source-2026-11-26); research explores selective repair, competing explanations, stateful discovery, and evidence-gated adaptation |
 | **[Atlas Core](https://github.com/nawnie/atlas-core)** | Deterministic agent/runtime infrastructure: canonical events, provenance, approval gates, replay/idempotency, recovery, rollback evidence, bounded provider interfaces, and claim-level citations |
 | **[AIWF Studio](https://github.com/nawnie/AIWF-Studio)** | Local-first Windows creative AI workspace with FastAPI + React/TypeScript, replaceable local backends, model-family routing, install/upgrade safeguards, benchmarking, and renderer QA |
 | **[Model Operating Kernel](https://github.com/nawnie/Model-Operating-Kernel)** | Resource-aware model/backend router and execution runtime with explicit policies, VRAM budgeting, circuit breaking, local backend lanes, and replayable traces; now being narrowed back to routing rather than Kairo-style reasoning research |
