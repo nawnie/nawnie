@@ -1,24 +1,35 @@
 # Shawn O'Hagan
 
-<p align="center">
-  <img src="assets/AIWF_LOGO.png" alt="AI Without Fear" width="150">
-</p>
+**Applied AI systems developer | Systems integration | Hospitality technology**
 
-<p align="center">
-  <strong>Applied AI systems, local/edge inference, agent infrastructure, evaluation, and research engineering for real hardware.</strong>
-</p>
+I build reliable software for real operational problems: local AI applications, agent runtimes, workflow automation, and business systems. My background in multi-state hotel operations informs how I approach requirements, exceptions, recovery, and deployment.
 
-<p align="center">
-  <a href="https://aiembeddedsystems.com/">AI Embedded Systems</a>
-  &nbsp;|&nbsp;
-  <a href="https://ai-wf.org/">AI Without Fear</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/nawnie">GitHub</a>
-</p>
+[AI Embedded Systems](https://aiembeddedsystems.com/) · [AI Without Fear](https://ai-wf.org/)
 
-I build the systems that models have to live inside: routing, evaluation, provenance, recovery, developer tools, GPU-aware applications, and interfaces that make failure states visible instead of pretending they do not exist.
+## Start here — selected engineering work
 
-My background is in operations leadership, so I tend to engineer around handoffs, exceptions, audit trails, recovery paths, limited resources, and users who cannot stop the operation to debug the software.
+| Project | Problem solved | Evidence and maturity |
+| --- | --- | --- |
+| [Atlas Core](https://github.com/nawnie/atlas-core) | Reliable business automation with provenance, approval and repeat-safe execution | Runnable deterministic hotel sandbox; not a live vendor integration |
+| [AIWF Studio / AES Studio](https://github.com/nawnie/AIWF-Studio) | Local creative AI on consumer Windows hardware | Native tester preview; hardware/backend limitations documented |
+| [Model Operating Kernel](https://github.com/nawnie/Model-Operating-Kernel) | Resource-aware model routing and bounded fallback | Implemented router and test harness; research paths separately scoped |
+| [ReTrain](https://github.com/nawnie/ReTrain) | Inspectable local model fine-tuning | Supported training paths, readiness checks and run telemetry |
+| [Model Speedometer](https://github.com/nawnie/model-speedometer) | Accurate local inference and hardware telemetry | Native Windows utility with build-verification command |
+| [Front Desk Lite](projects/frontdesk-lite/ROADMAP.md) | Offline hotel PMS with migration, permissions and backup recovery | Private C++17/Win32/SQLite release candidate; Windows validation and pilot pending |
+
+## Industry experience
+
+My hospitality background includes multi-property operations, property conversions, PMS administration, staff training and coordination of system cutovers. I work across technical and operational teams and focus on making systems understandable and recoverable for their users.
+
+**Role interests:** technical implementation, systems integration, hospitality technology, applied AI engineering, developer tools and agent reliability.
+
+**Technical stack:** Python, FastAPI, React, TypeScript, C++17, Win32, SQLite, Git, PowerShell, CMake, pytest, local inference and GPU-aware tooling.
+
+[Practical operations demos and case studies](projects/client-work-samples/README.md) · [Front Desk Lite validation roadmap](projects/frontdesk-lite/ROADMAP.md)
+
+---
+
+## Extended engineering portfolio
 
 ## Selected client-work samples
 
@@ -112,7 +123,7 @@ Shawn Core / human-facing orchestrator
 
 I am most interested in the layer where models meet real machines. The useful question is not only *can the model do it?* It is also: **what state changed, what evidence do we have, what happens when it fails, and can a person recover the system without rebuilding the universe?**
 
-I am targeting **Applied AI, AI Developer Tools, Agent Systems, Local Inference, Edge AI, AI Safety / Agent Reliability, and ML Systems Prototyping** roles.
+My technical interests include applied AI, developer tools, agent systems, local inference, edge AI and reliability research.
 
 > Historical forks, mirrors, upstream experiments, and imported projects remain visible on this account as part of the learning trail, but they are not presented as original engineering. The projects above are the work I want evaluated first.
 
