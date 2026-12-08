@@ -10,7 +10,7 @@ I build reliable software for real operational problems: local AI applications, 
 
 | Project | Problem solved | Evidence and maturity |
 | --- | --- | --- |
-| [Atlas Core](https://github.com/nawnie/atlas-core) | Reliable business automation with provenance, approval and repeat-safe execution | Runnable deterministic hotel sandbox; not a live vendor integration |
+| [Atlas Core](https://github.com/nawnie/atlas-core) ([demo guide](projects/atlas-core/DEMO.md)) | Reliable business automation with provenance, approval and repeat-safe execution | Runnable deterministic hotel sandbox; not a live vendor integration |
 | [AIWF Studio / AES Studio](https://github.com/nawnie/AIWF-Studio) | Local creative AI on consumer Windows hardware | Native tester preview; hardware/backend limitations documented |
 | [Model Operating Kernel](https://github.com/nawnie/Model-Operating-Kernel) | Resource-aware model routing and bounded fallback | Implemented router and test harness; research paths separately scoped |
 | [ReTrain](https://github.com/nawnie/ReTrain) | Inspectable local model fine-tuning | Supported training paths, readiness checks and run telemetry |
